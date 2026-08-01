@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior:smooth; background:#070908; }
+body { margin:0; background:#070908; color:#f3f5f0; font-family:Arial,Helvetica,sans-serif; }
+::selection { background:#d9ff43; color:#070908; }
+.gridline { background-image:linear-gradient(rgba(217,255,67,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(217,255,67,.08) 1px,transparent 1px); background-size:56px 56px; }
+.grain:after { content:""; pointer-events:none; position:absolute; inset:0; opacity:.08; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E"); }
+.eyebrow { @apply text-[10px] font-bold tracking-[.22em] uppercase text-red; }
+.button { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-xs font-bold tracking-[.12em] uppercase transition hover:-translate-y-0.5; }
+.button-primary { @apply button bg-red text-white hover:bg-white hover:text-black; }
+.button-ghost { @apply button border border-white/20 hover:border-red hover:text-red; }
